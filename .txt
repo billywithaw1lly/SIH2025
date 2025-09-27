@@ -1,0 +1,3 @@
+python video.py your_video.mp4 --model gun_dtct_best.pt --conf 0.3 --save-output out.mp4
+
+python video.py your_video.mp4 --model gun_dtct_best.pt --conf 0.3 --save-output out.mp4 --display
